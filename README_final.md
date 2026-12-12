@@ -14,7 +14,7 @@ Asistente conversacional para simulacros en el Valle de los Chillos. Atiende a c
 |---|---|
 | _nombre_ | Persona 1: normativa (RAG) y prompts |
 | _nombre_ | Persona 2: lugares y extracción multimodal |
-| _nombre_ | Persona 3: rutas y mapas |
+| Shanney Caicho | Persona 3: rutas y mapas |
 | Bianca Fajardo | Persona 4: acción, orquestador, integración y evaluación |
 
 ## Instalación y ejecución
