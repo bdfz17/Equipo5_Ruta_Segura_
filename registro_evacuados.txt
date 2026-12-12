@@ -1,0 +1,1 @@
+EVA-0001 | 2026-12-12 12:23 | nombre=Pedro Simbaña | recogida=Mercado de Conocoto | condicion=silla de ruedas | destino=Parque la Armenia | llegada=08:15 | brigadista=Ana Rea
