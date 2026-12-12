@@ -35,7 +35,7 @@ Copy-Item .env.example .env
 GOOGLE_API_KEY=su_clave
 ```
 
-**Ejecución:** abrir `Persona4_Orquestador_RutaSegura.ipynb` con el kernel `.venv` y ejecutar las celdas.
+**Ejecución:** abrir `Orquestador_RutaSegura.ipynb` con el kernel `.venv` y ejecutar las celdas.
 
 - La celda 3.0 carga las coordenadas de prueba y debe ejecutarse antes de usar el agente.
 - Para conversar, debe encontrarse `CHAT_EN_VIVO = True` en la sección 7. Escribir `salir` para terminar.
