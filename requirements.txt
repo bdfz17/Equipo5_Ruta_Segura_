@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-google-genai
+langchain-chroma
+chromadb
+python-dotenv
+osmnx
+networkx
+folium
+pillow
+geopandas
+shapely
+scikit-learn
+arize-phoenix
+openinference-instrumentation-langchain

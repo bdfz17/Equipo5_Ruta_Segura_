@@ -1,0 +1,6 @@
+.env
+chroma_db/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+chroma_lugares_db/

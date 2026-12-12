@@ -1,0 +1,246 @@
+FICHAS DE LUGARES — PUNTOS SEGUROS DEL DISTRITO METROPOLITANO DE QUITO
+Fuente: Geoportal del Municipio de Quito (puntos_seguros), descargado el 01/12/2026.
+Formato: una ficha por lugar, separadas por "---". Los campos LATITUD y LONGITUD
+deben ir a la METADATA del chunk, no al texto que se convierte en embedding.
+
+---
+ID: PS-05
+Nombre: Parque Ingles
+Tipo: punto seguro de concentración
+Dirección: General Vicente y Aguirre y Machala
+Capacidad (personas): 13000
+LATITUD: -0.132562
+LONGITUD: -78.499122
+---
+ID: PS-03
+Nombre: Parque Itchimbia
+Tipo: punto seguro de concentración
+Dirección: Itchimbía y Fray Jodoco Ricke
+Capacidad (personas): 50000
+LATITUD: -0.222667
+LONGITUD: -78.499618
+---
+ID: PS-02
+Nombre: Parque Metropolitano de Quito
+Tipo: punto seguro de concentración
+Dirección: Guanlguiltagua y Diego Noboa
+Capacidad (personas): 50000
+LATITUD: -0.179226
+LONGITUD: -78.462158
+---
+ID: PS-01
+Nombre: Parque La Carolina
+Tipo: punto seguro de concentración
+Dirección: Av. Eloy Alfaro y República
+Capacidad (personas): 128000
+LATITUD: -0.183571
+LONGITUD: -78.484458
+---
+ID: PS-15
+Nombre: Parque El Ejido
+Tipo: punto seguro de concentración
+Dirección: Av. Tarqui y Av.10 de Agosto
+Capacidad (personas): 39500
+LATITUD: -0.209086
+LONGITUD: -78.498533
+---
+ID: PS-04
+Nombre: Parque El Arbolito
+Tipo: punto seguro de concentración
+Dirección: Av. 12 de octubre y Tarqui
+Capacidad (personas): 10000
+LATITUD: -0.211154
+LONGITUD: -78.496750
+---
+ID: PS-09
+Nombre: Parque Ecológico Solanda
+Tipo: punto seguro de concentración
+Dirección: José Abarcas y J Alemán
+Capacidad (personas): 7000
+LATITUD: -0.269495
+LONGITUD: -78.538711
+---
+ID: PS-06
+Nombre: Parque La Luz
+Tipo: punto seguro de concentración
+Dirección: Diógenes Paredes y Rafael Ramos
+Capacidad (personas): 8300
+LATITUD: -0.148024
+LONGITUD: -78.478031
+---
+ID: PS-07
+Nombre: Terreno La Pampa Calderón
+Tipo: punto seguro de concentración
+Dirección: Independencia, entre Giovanni Calles y 9 de Agosto
+Capacidad (personas): 3500
+LATITUD: -0.098870
+LONGITUD: -78.424923
+---
+ID: PS-08
+Nombre: Área Recreativa Carapungo
+Tipo: punto seguro de concentración
+Dirección: José Velasco Ibarra y Juan de Dios Martínez
+Capacidad (personas): 7400
+LATITUD: -0.097856
+LONGITUD: -78.453003
+---
+ID: PS-12
+Nombre: Planta de Tratamiento Puengasi
+Tipo: punto seguro de concentración
+Dirección: Av. Simón Bolivar junto PM
+Capacidad (personas): 65500
+LATITUD: -0.238320
+LONGITUD: -78.495285
+---
+ID: PS-11
+Nombre: Parque La Moya
+Tipo: punto seguro de concentración
+Dirección: Julio Moreno y Mideros, Conocoto
+Capacidad (personas): 17000
+LATITUD: -0.300532
+LONGITUD: -78.472477
+---
+ID: PS-14
+Nombre: Parque El Heraldo
+Tipo: punto seguro de concentración
+Dirección: El Heraldo y el Día
+Capacidad (personas): 3900
+LATITUD: -0.172401
+LONGITUD: -78.477753
+---
+ID: PS-10
+Nombre: Parque Bretaña
+Tipo: punto seguro de concentración
+Dirección: Calle el Beaterio y Calle A, Conocoto
+Capacidad (personas): 13700
+LATITUD: -0.324012
+LONGITUD: -78.534803
+---
+ID: PS-16
+Nombre: Parque La Alameda
+Tipo: punto seguro de concentración
+Dirección: Av. 10 de Agosto y Gran Colombia
+Capacidad (personas): 15400
+LATITUD: -0.214757
+LONGITUD: -78.502317
+---
+ID: PS-17
+Nombre: Parque Sixto María Durán
+Tipo: punto seguro de concentración
+Dirección: Duarte y Brasil
+Capacidad (personas): 2100
+LATITUD: -0.153105
+LONGITUD: -78.491884
+---
+ID: PS-18
+Nombre: Parque Matovelle
+Tipo: punto seguro de concentración
+Dirección: Juan Alzuro y Calle K Barrera
+Capacidad (personas): 4480
+LATITUD: -0.142925
+LONGITUD: -78.471721
+---
+ID: PS-19
+Nombre: Parque la Victoria
+Tipo: punto seguro de concentración
+Dirección: Pio Jaramillo e Isaac Barrera
+Capacidad (personas): 9830
+LATITUD: -0.141217
+LONGITUD: -78.476209
+---
+ID: PS-21
+Nombre: Parque Einstein
+Tipo: punto seguro de concentración
+Dirección: Roberto Andrade y Alberto Einstein
+Capacidad (personas): 4200
+LATITUD: -0.088779
+LONGITUD: -78.479388
+---
+ID: PS-22
+Nombre: Equipamiento Central Carcelén
+Tipo: punto seguro de concentración
+Dirección: G.Duarte y Alejandro Ponce
+Capacidad (personas): 21800
+LATITUD: -0.087592
+LONGITUD: -78.470170
+---
+ID: PS-23
+Nombre: Parque Coop 14 de Enero
+Tipo: punto seguro de concentración
+Dirección: Chicaña y Paquisha
+Capacidad (personas): 4400
+LATITUD: -0.260418
+LONGITUD: -78.540280
+---
+ID: PS-24
+Nombre: Parque la Raya
+Tipo: punto seguro de concentración
+Dirección: San Luis y Av. Teniente Hugo Ortiz
+Capacidad (personas): 5000
+LATITUD: -0.253730
+LONGITUD: -78.527023
+---
+ID: PS-25
+Nombre: Parque Nueva Aurora
+Tipo: punto seguro de concentración
+Dirección: Manuel Guamaní y Principal
+Capacidad (personas): 14300
+LATITUD: -0.319880
+LONGITUD: -78.551843
+---
+ID: PS-26
+Nombre: Parque las Cuadras
+Tipo: punto seguro de concentración
+Dirección: Av. Rumichaca y Av. Morán Valverde
+Capacidad (personas): 50300
+LATITUD: -0.287468
+LONGITUD: -78.547722
+---
+ID: PS-27
+Nombre: Parque Metropolitano Sur
+Tipo: punto seguro de concentración
+Dirección: Sector de El Troje, Av. Simón Bolívar
+Capacidad (personas): 50000
+LATITUD: -0.329165
+LONGITUD: -78.516246
+---
+ID: PS-28
+Nombre: Parque la Armenia
+Tipo: punto seguro de concentración
+Dirección: Autopista General Rumiñahui, Puente 3
+Capacidad (personas): 50000
+LATITUD: -0.270168
+LONGITUD: -78.470290
+---
+ID: PS-30
+Nombre: Parque Central Tumbaco
+Tipo: punto seguro de concentración
+Dirección: Francisco de Orellana y Eugenio Espejo
+Capacidad (personas): 1480
+LATITUD: -0.212360
+LONGITUD: -78.404620
+---
+ID: PS-20
+Nombre: Parque Isla Seymur
+Tipo: punto seguro de concentración
+Dirección: Isla Seymur e Isla Floreana
+Capacidad (personas): 3330
+LATITUD: -0.166112
+LONGITUD: -78.481737
+---
+ID: PS-29
+Nombre: Complejo de la Empresa Eléctrica
+Tipo: punto seguro de concentración
+Dirección: Reservorio de Cumbaya
+Capacidad (personas): 40000
+LATITUD: -0.188017
+LONGITUD: -78.418561
+---
+ID: PS-13
+Nombre: Parque de la Mujer
+Tipo: punto seguro de concentración
+Dirección: Av. Mariana de Jesús y Diego Martín de Utreras
+Capacidad (personas): 20000
+LATITUD: -0.184129
+LONGITUD: -78.499450
+---
