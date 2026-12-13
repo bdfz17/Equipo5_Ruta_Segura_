@@ -1,0 +1,22 @@
+{
+  "obligatorios": [
+    "nombre",
+    "punto_recogida",
+    "condicion",
+    "destino",
+    "hora_llegada",
+    "brigadista"
+  ],
+  "no_obligatorios": [
+    "telefono",
+    "direccion_o_referencia"
+  ],
+  "condicion_valores_permitidos": [
+    "silla de ruedas",
+    "adulto mayor",
+    "embarazada",
+    "niño",
+    "ninguna"
+  ],
+  "fuente": "02_Plan_Brigadas_Comunitarias.txt 8 y 7"
+}
