@@ -13,7 +13,7 @@ Asistente conversacional para simulacros en el Valle de los Chillos. Atiende a c
 | Integrante | Responsabilidad |
 |---|---|
 | Iván Moya | Persona 1: normativa (RAG) y prompts |
-| _nombre_ | Persona 2: lugares y extracción multimodal |
+| Diego Guatos | Persona 2: lugares y extracción multimodal |
 | Shanney Caicho | Persona 3: rutas y mapas |
 | Bianca Fajardo | Persona 4: acción, orquestador, integración y evaluación |
 
