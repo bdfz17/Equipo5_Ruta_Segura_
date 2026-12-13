@@ -41,7 +41,7 @@ GOOGLE_API_KEY=su_clave
 - Para conversar, debe encontrarse `CHAT_EN_VIVO = True` en la sección 7. Escribir `salir` para terminar.
 - Trazas de Phoenix: `http://localhost:6006`. Si no arranca, ejecutar `phoenix serve` en otra terminal.
 
-Cada agente tiene además su notebook (`Persona1_...`, `Persona2_...`, `Persona3_...`). Los módulos de la Persona 2 se prueban con:
+Cada agente tiene además su notebook. Los módulos de la Persona 2 se prueban con:
 
 ```powershell
 python Lugares\lugares.py
