@@ -195,6 +195,7 @@ El refuerzo no está activo en el agente por defecto. La prueba de imagen no eva
 **Datos y rutas**
 - Las coordenadas de las direcciones son aproximaciones del equipo; no hay geocodificador.
 - El grafo es de OpenStreetMap (01/12/2026) y no reemplaza a las rutas oficiales.
+- Los mapas de `folium` se generan correctamente: la ruta, las zonas de amenaza sombreadas y los marcadores numerados se dibujan. Pero en nuestro entorno (Jupyter, mapa abierto en un `IFrame`) el fondo de calles no cargó
 - Solo La Armenia, La Moya, Puengasí, Metropolitano Sur y algunos puntos del borde quedan dentro de la cobertura del grafo.
 - Se pierden las calles que solo tocan el borde de la zona (criterio conservador).
 - "Cercanía al cauce" se mide como distancia a la zona, porque no hay capa de ríos.
