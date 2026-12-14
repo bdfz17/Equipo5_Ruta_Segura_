@@ -207,3 +207,5 @@ El refuerzo no está activo en el agente por defecto. La prueba de imagen no eva
 - El registro valida que el dato exista y tenga formato, no que sea verdadero. Solo la hora se contrasta con lo que escribió el usuario.
 - La memoria se pierde al reiniciar.
 - El juez es el mismo modelo que se evalúa y calificó con 5 un caso que no cumple.
+
+Video: https://drive.google.com/file/d/1TDAq-zZqMJVIvi7PMolH7vu5cJmseWGX/view?usp=drivesdk
